@@ -1,0 +1,15 @@
+{
+  "title": "Pat Ryan Things : Fabrication + Installation",
+  "description": "Pat Ryan Things designs, fabricates and installs custom architectural projects for home, commercial and industrial environments. Thirty years in the design-build business.",
+  "language": "en",
+  "openGraph": {
+    "image": "/assets/818d4407ca6fbe33e1279bb4694df8a2573523c7.png"
+  },
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
